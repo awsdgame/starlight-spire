@@ -1,0 +1,6 @@
+:root { color-scheme: dark; }
+body { margin:0; display:flex; flex-direction:column; align-items:center; justify-content:center; min-height:100vh; background:radial-gradient(1200px 600px at 50% 30%, #1b1b34 0%, #0a0a18 60%, #000 100%); font-family: system-ui, Arial, sans-serif; }
+h1 { margin:8px 0 4px; color:#eef; letter-spacing:0.5px; }
+p { margin:0 0 10px; color:#bcd; font-size:14px; opacity:.9 }
+canvas { width:480px; height:720px; image-rendering: pixelated; border:2px solid #344; box-shadow:0 10px 30px rgba(0,0,0,.6); background:linear-gradient(#050510,#0a0a1a); }
+#ui { margin-top:10px; color:#def; font-weight:700; font-size:16px; }
